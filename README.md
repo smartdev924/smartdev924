@@ -55,6 +55,7 @@ Worked with clients on building and maintaining web and mobile applications, inc
 ## 📫 Contact
 
 GitHub: @smartdev924
+GMail: smartdev924@gmail.com
 Open for freelance projects and collaboration opportunities.
 
 ---
