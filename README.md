@@ -33,7 +33,7 @@ SaaS Platforms • Mobile Apps • E-commerce Systems • CRM/ERP Solutions • 
 **GitHub:** @smartdev924
 **Email:** [smartdev924@gmail.com](mailto:smartdev924@gmail.com)
 **Telegram:** @luckycstar
-**Phone:** +48 692 050 579
+
 
 Open for freelance projects, contract work, and long-term collaborations.
 
