@@ -206,7 +206,8 @@ Key responsibilities include:
 
 **GitHub:** @smartdev924
 **Email:** [smartdev924@gmail.com](mailto:smartdev924@gmail.com)
-
+**Telegram:** @luckycstar
+**Telegram:** +48 692 050 579
 Available for:
 
 * Freelance Projects
